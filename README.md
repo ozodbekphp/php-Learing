@@ -1,7 +1,6 @@
 # PHP — Noldan Professional Darajagacha
 ## To'liq O'quv Qo'llanma (Real Loyihalar bilan)
 
-> **Muallif:** Claude AI  
 > **Daraja:** Boshlang'ich → O'rta → Ilg'or  
 > **Maqsad:** PHP ni amaliy, real loyihalar orqali o'rganish
 
